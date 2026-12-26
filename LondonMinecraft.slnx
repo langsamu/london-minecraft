@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LondonMinecraft/LondonMinecraft.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LondonMinecraft.Tests/LondonMinecraft.Tests.csproj" />
+  </Folder>
+</Solution>
